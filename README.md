@@ -9,5 +9,7 @@
 | 2 | LEDs, Buttons, Interrupts: 4 алгоритми блимання, перемикання кожні 3 с | [main.c](Lab2/main.c), [lab2.ioc](Lab2/lab2.ioc) |
 | 3 | Timers: Timer4 PWM, варіант 8 (3.38 кГц; 84/78/41/50 %) | [main.c](Lab3/main.c), [lab3.ioc](Lab3/lab3.ioc) |
 | 4 | ADC: потенціометр на PA3 (ADC1_IN3), середнє з 256 вимірювань | [main.c](Lab4/main.c), [lab4.ioc](Lab4/lab4.ioc) |
+| 5 | UART: керування світлодіодами з PuTTY через USART3 (PD8/PD9), 19200 8N1 | [main.c](Lab5/main.c), [lab5.ioc](Lab5/lab5.ioc) |
+| 6 | I2C: аудіо-ЦАП CS43L22, Beep Generator, мелодія «Ода до радості» 3 рази | [main.c](Lab6/main.c), [lab6.ioc](Lab6/lab6.ioc) |
 
 У кожній папці лежить `main.c` (код користувача між маркерами `USER CODE`) і `.ioc` (конфігурація CubeMX), з якого можна згенерувати решту проєкту.
